@@ -1,0 +1,953 @@
+[
+  {
+    "title": "RWJ University Hospital - New Brunswick",
+    "address": "1 Robert Wood Johnson Pl, New Brunswick, NJ 08901",
+    "website": "https://www.rwjbh.org/rwj-university-hospital-new-brunswick/volunteer-opportunities-at-rwjuh/teen-volunteers/",
+    "age": "14+ (Teen Volunteer Program)",
+    "categories": ["Healthcare", "Patient Care", "Gift Shop"],
+    "contact": "(732) 235-6100"
+  },
+  {
+    "title": "RWJ University Hospital - Somerset",
+    "address": "110 Rehill Ave, Somerville, NJ 08876",
+    "website": "https://www.rwjbh.org/rwj-university-hospital-somerset/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Transport", "Administration"],
+    "contact": "(908) 685-2200"
+  },
+  {
+    "title": "RWJ University Hospital - Hamilton",
+    "address": "1 Hamilton Health Pl, Hamilton, NJ 08690",
+    "website": "https://www.rwjbh.org/rwj-university-hospital-hamilton/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Care", "Clerical"],
+    "contact": "(609) 586-7900"
+  },
+  {
+    "title": "Morristown Medical Center",
+    "address": "100 Madison Ave, Morristown, NJ 07960",
+    "website": "https://ahs.atlantichealth.org/patients-visitors/donate-volunteer/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Care", "Information Desk"],
+    "contact": "(973) 971-5000"
+  },
+  {
+    "title": "Overlook Medical Center",
+    "address": "99 Beauvoir Ave, Summit, NJ 07901",
+    "website": "https://ahs.atlantichealth.org/overlook/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Support", "Gift Shop"],
+    "contact": "(908) 522-2000"
+  },
+  {
+    "title": "Newton Medical Center",
+    "address": "175 High St, Newton, NJ 07860",
+    "website": "https://ahs.atlantichealth.org/newton/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Care", "Clerical"],
+    "contact": "(973) 383-2121"
+  },
+  {
+    "title": "Hackensack University Medical Center",
+    "address": "30 Prospect Ave, Hackensack, NJ 07601",
+    "website": "https://www.hackensackmeridianhealth.org/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Transport", "Administration"],
+    "contact": "(551) 996-2000"
+  },
+  {
+    "title": "Jersey Shore University Medical Center",
+    "address": "1945 Route 33, Neptune, NJ 07753",
+    "website": "https://www.hackensackmeridianhealth.org/jersey-shore/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Care", "Gift Shop"],
+    "contact": "(732) 775-5500"
+  },
+  {
+    "title": "Riverview Medical Center",
+    "address": "1 Riverview Plaza, Red Bank, NJ 07701",
+    "website": "https://www.hackensackmeridianhealth.org/riverview/volunteer/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Support", "Information"],
+    "contact": "(732) 741-2700"
+  },
+  {
+    "title": "Mountainside Medical Center",
+    "address": "1 Bay Ave, Montclair, NJ 07042",
+    "website": "https://mountainsidemedicalcenter.com/patients-and-visitors/volunteering/",
+    "age": "16+",
+    "categories": ["Healthcare", "Patient Care", "Summer Programs"],
+    "contact": "(973) 429-6000"
+  },
+  {
+  "title": "Monmouth County Library - Colts Neck",
+  "address": "420 Route 34, Colts Neck, NJ 07722",
+  "website": "https://www.monmouthcountylib.org/branches/colts-neck/",
+  "age": "14+",
+  "categories": ["Library Support", "Teen Programs"],
+  "contact": "(732) 431-7220"
+},
+{
+  "title": "Monmouth County Library - Marlboro",
+  "address": "1251 Route 9 N, Marlboro, NJ 07746",
+  "website": "https://www.monmouthcountylib.org/branches/marlboro/",
+  "age": "14+",
+  "categories": ["Library Support", "Children's Programs"],
+  "contact": "(732) 536-9406"
+},
+{
+  "title": "Monmouth County Library - Howell",
+  "address": "318 Old Tavern Rd, Howell, NJ 07731",
+  "website": "https://www.monmouthcountylib.org/branches/howell/",
+  "age": "14+",
+  "categories": ["Library Support", "Community Events"],
+  "contact": "(732) 363-1435"
+},
+{
+  "title": "Monmouth County Library - Freehold",
+  "address": "28 E Main St, Freehold, NJ 07728",
+  "website": "https://www.monmouthcountylib.org/branches/freehold/",
+  "age": "14+",
+  "categories": ["Library Support", "Local History"],
+  "contact": "(732) 431-7220"
+},
+{
+  "title": "Monmouth County Library - Wall",
+  "address": "2700 Allaire Rd, Wall, NJ 07719",
+  "website": "https://www.monmouthcountylib.org/branches/wall/",
+  "age": "14+",
+  "categories": ["Library Support", "Technology Programs"],
+  "contact": "(732) 449-8877"
+},
+{
+  "title": "Morris County Library - Whippany",
+  "address": "30 E Hanover Ave, Whippany, NJ 07981",
+  "website": "https://www.morris.lib.nj.us/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "Reading Programs"],
+  "contact": "(973) 285-6930"
+},
+{
+  "title": "Morris County Library - Randolph",
+  "address": "28 Calais Rd, Randolph, NJ 07869",
+  "website": "https://www.morris.lib.nj.us/branches/randolph/",
+  "age": "14+",
+  "categories": ["Library Support", "Community Programs"],
+  "contact": "(973) 328-1482"
+},
+{
+  "title": "Morris County Library - Parsippany",
+  "address": "449 Halsey Rd, Parsippany, NJ 07054",
+  "website": "https://www.morris.lib.nj.us/branches/parsippany/",
+  "age": "14+",
+  "categories": ["Library Support", "Children's Programs"],
+  "contact": "(973) 887-3865"
+},
+{
+  "title": "Morris County Library - Chatham",
+  "address": "214 Main St, Chatham, NJ 07928",
+  "website": "https://www.morris.lib.nj.us/branches/chatham/",
+  "age": "14+",
+  "categories": ["Library Support", "Teen Programs"],
+  "contact": "(973) 635-0603"
+},
+{
+  "title": "Morris County Library - Florham Park",
+  "address": "107 Ridgedale Ave, Florham Park, NJ 07932",
+  "website": "https://www.morris.lib.nj.us/branches/florham-park/",
+  "age": "14+",
+  "categories": ["Library Support", "Technology Help"],
+  "contact": "(973) 377-2712"
+},{
+  "title": "Morris County Library - Hanover",
+  "address": "1 Myrtle Ave, Hanover, NJ 07936",
+  "website": "https://www.morris.lib.nj.us/branches/hanover/",
+  "age": "14+",
+  "categories": ["Library Support", "Adult Programs"],
+  "contact": "(973) 428-3555"
+},
+{
+  "title": "Burlington County Library - Westampton",
+  "address": "5 Pioneer Blvd, Westampton, NJ 08060",
+  "website": "https://www.bcls.lib.nj.us/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "Community Programs"],
+  "contact": "(609) 267-9660"
+},
+{
+  "title": "Burlington County Library - Delran",
+  "address": "84 Hartwell Ave, Delran, NJ 08075",
+  "website": "https://www.bcls.lib.nj.us/branches/delran/",
+  "age": "14+",
+  "categories": ["Library Support", "Children's Programs"],
+  "contact": "(856) 461-6878"
+},
+{
+  "title": "Burlington County Library - Evesham",
+  "address": "984 Tuckerton Rd, Marlton, NJ 08053",
+  "website": "https://www.bcls.lib.nj.us/branches/evesham/",
+  "age": "14+",
+  "categories": ["Library Support", "Teen Programs"],
+  "contact": "(856) 983-1333"
+},
+{
+  "title": "Burlington County Library - Pemberton",
+  "address": "16 Broadway, Browns Mills, NJ 08015",
+  "website": "https://www.bcls.lib.nj.us/branches/pemberton/",
+  "age": "14+",
+  "categories": ["Library Support", "Community Events"],
+  "contact": "(609) 893-8262"
+},
+{
+  "title": "Ocean County Library - Toms River",
+  "address": "101 Washington St, Toms River, NJ 08753",
+  "website": "https://www.oceancountylibrary.org/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "Children's Programs"],
+  "contact": "(732) 349-6200"
+},
+{
+  "title": "Ocean County Library - Brick",
+  "address": "401 Chambers Bridge Rd, Brick, NJ 08723",
+  "website": "https://www.oceancountylibrary.org/branches/brick/",
+  "age": "14+",
+  "categories": ["Library Support", "Teen Programs"],
+  "contact": "(732) 477-4513"
+},
+{
+  "title": "Ocean County Library - Lacey",
+  "address": "10 E Lacey Rd, Forked River, NJ 08731",
+  "website": "https://www.oceancountylibrary.org/branches/lacey/",
+  "age": "14+",
+  "categories": ["Library Support", "Reading Programs"],
+  "contact": "(609) 693-5133"
+},
+{
+  "title": "Ocean County Library - Jackson",
+  "address": "2 Jackson Dr, Jackson, NJ 08527",
+  "website": "https://www.oceancountylibrary.org/branches/jackson/",
+  "age": "14+",
+  "categories": ["Library Support", "Community Programs"],
+  "contact": "(732) 928-4400"
+},
+{
+  "title": "Old Bridge Public Library",
+  "address": "1 Old Bridge Plaza, Old Bridge, NJ 08857",
+  "website": "https://oldbridgelibrary.org/teens/teen-volunteering/",
+  "age": "Grades 6-12",
+  "categories": ["Library Support", "Children's Programs", "Summer Reading"],
+  "contact": "(732) 721-5600"
+},{
+  "title": "Newark Public Library",
+  "address": "5 Washington St, Newark, NJ 07102",
+  "website": "https://npl.org/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "Literacy Programs"],
+  "contact": "(973) 733-7800"
+},
+{
+  "title": "Jersey City Public Library",
+  "address": "472 Jersey Ave, Jersey City, NJ 07302",
+  "website": "https://www.jclibrary.org/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "Computer Classes"],
+  "contact": "(201) 547-4500"
+},
+{
+  "title": "Hoboken Public Library",
+  "address": "411 Park Ave, Hoboken, NJ 07030",
+  "website": "https://www.hobokenpubliclibrary.org/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "Children's Programs"],
+  "contact": "(201) 420-2346"
+},
+{
+  "title": "Paterson Free Public Library",
+  "address": "250 Broadway, Paterson, NJ 07501",
+  "website": "https://www.patersonlibrary.org/volunteer/",
+  "age": "14+",
+  "categories": ["Library Support", "ESL Programs"],
+  "contact": "(973) 321-1223"
+},
+{
+  "title": "PALS Learning Center - Old Bridge",
+  "address": "3644 Route 516, Old Bridge, NJ 08857",
+  "website": "http://www.palsoldbridge.com/",
+  "age": "14+",
+  "categories": ["Tutoring", "Academic Support", "Volunteer Tutoring"],
+  "contact": "(732) 607-8100"
+},
+{
+  "title": "PALS Learning Center - Edison",
+  "address": "1906 Oak Tree Rd, Edison, NJ 08820",
+  "website": "https://palsnorthedison.com/",
+  "age": "14+",
+  "categories": ["Tutoring", "Math Support", "Reading Support"],
+  "contact": "(732) 549-7257"
+},
+{
+  "title": "PALS Learning Center - South Plainfield",
+  "address": "1763 Park Ave, South Plainfield, NJ 07080",
+  "website": "https://palssouthplainfield.com/",
+  "age": "14+",
+  "categories": ["Tutoring", "Academic Support", "Volunteer Assistance"],
+  "contact": "(908) 757-7257"
+},
+{
+  "title": "STEAMpark - Teen STEM Mentoring",
+  "address": "Various locations in NJ",
+  "website": "https://www.steampark.org/",
+  "age": "High school students",
+  "categories": ["STEM Education", "Mentoring", "Community Service"],
+  "contact": "Contact through website"
+},
+{
+  "title": "Kumon Math & Reading Center - Princeton",
+  "address": "3535 US Route 1, Princeton, NJ 08540",
+  "website": "https://www.kumon.com/princeton-nj/",
+  "age": "16+",
+  "categories": ["Tutoring Assistant", "Educational Support"],
+  "contact": "(609) 799-2011"
+},
+{
+  "title": "Kumon Math & Reading Center - Edison",
+  "address": "1655 Oak Tree Rd, Edison, NJ 08820",
+  "website": "https://www.kumon.com/edison-nj/",
+  "age": "16+",
+  "categories": ["Tutoring Assistant", "Student Support"],
+  "contact": "(732) 549-0606"
+},{
+  "title": "Kumon Math & Reading Center - Cherry Hill",
+  "address": "1990 Marlton Pike E, Cherry Hill, NJ 08003",
+  "website": "https://www.kumon.com/cherry-hill-nj/",
+  "age": "16+",
+  "categories": ["Tutoring Assistant", "Academic Support"],
+  "contact": "(856) 424-0200"
+},
+{
+  "title": "Kumon Math & Reading Center - Morristown",
+  "address": "91 Speedwell Ave, Morristown, NJ 07960",
+  "website": "https://www.kumon.com/morristown-nj/",
+  "age": "16+",
+  "categories": ["Tutoring Assistant", "Educational Support"],
+  "contact": "(973) 538-1616"
+},
+{
+  "title": "Sylvan Learning Center - Parsippany",
+  "address": "1130 Parsippany Blvd, Parsippany, NJ 07054",
+  "website": "https://www.sylvanlearning.com/locations/parsippany/",
+  "age": "16+",
+  "categories": ["Tutoring Support", "Educational Programs"],
+  "contact": "(973) 263-8800"
+},
+{
+  "title": "Sylvan Learning Center - Marlboro",
+  "address": "247 Route 9 S, Marlboro, NJ 07746",
+  "website": "https://www.sylvanlearning.com/locations/marlboro/",
+  "age": "16+",
+  "categories": ["Tutoring Support", "Test Prep Assistance"],
+  "contact": "(732) 536-9300"
+},
+{
+  "title": "Sylvan Learning Center - Cherry Hill",
+  "address": "1990 Marlton Pike E, Cherry Hill, NJ 08003",
+  "website": "https://www.sylvanlearning.com/locations/cherry-hill/",
+  "age": "16+",
+  "categories": ["Tutoring Support", "Academic Programs"],
+  "contact": "(856) 424-8100"
+},
+{
+  "title": "Learning Express - Westfield",
+  "address": "11 Elm St, Westfield, NJ 07090",
+  "website": "https://www.learningexpress.com/westfield/",
+  "age": "16+",
+  "categories": ["Educational Support", "Tutoring Assistant"],
+  "contact": "(908) 232-3500"
+},
+{
+  "title": "Mathnasium - Middletown",
+  "address": "1141 Route 35 S, Middletown, NJ 07748",
+  "website": "https://www.mathnasium.com/middletown/",
+  "age": "16+",
+  "categories": ["Math Tutoring Support", "Student Assistance"],
+  "contact": "(732) 671-1500"
+},
+{
+  "title": "Mathnasium - Princeton",
+  "address": "3535 US Route 1, Princeton, NJ 08540",
+  "website": "https://www.mathnasium.com/princeton/",
+  "age": "16+",
+  "categories": ["Math Tutoring Support", "Educational Programs"],
+  "contact": "(609) 514-9700"
+},
+{
+  "title": "Jersey Cares - Newark Office",
+  "address": "32 W Market St, Newark, NJ 07102",
+  "website": "https://www.jerseycares.org/",
+  "age": "All ages (youth programs available)",
+  "categories": ["Community Service", "Various Projects"],
+  "contact": "(973) 596-4660"
+},
+{
+  "title": "Jersey Cares - Trenton Office",
+  "address": "240 W State St, Trenton, NJ 08608",
+  "website": "https://www.jerseycares.org/",
+  "age": "All ages (youth programs available)",
+  "categories": ["Community Service", "Environmental Projects"],
+  "contact": "(609) 695-6274"
+},{
+  "title": "Jersey Cares - Camden Office",
+  "address": "1 Port Center, Camden, NJ 08103",
+  "website": "https://www.jerseycares.org/",
+  "age": "All ages (youth programs available)",
+  "categories": ["Community Service", "Various Projects"],
+  "contact": "(856) 757-5658"
+},
+{
+  "title": "Jersey Cares - Livingston Youth Service Events",
+  "address": "Livingston, NJ",
+  "website": "https://www.jerseycares.org/youth-service",
+  "age": "4-18 (Teen Service Events available)",
+  "categories": ["Community Service", "Kit Assembly", "Youth Programs"],
+  "contact": "(973) 596-4660"
+},
+{
+  "title": "American Red Cross - Northern New Jersey",
+  "address": "200 Executive Dr, West Orange, NJ 07052",
+  "website": "https://www.redcross.org/local/new-jersey/volunteer/",
+  "age": "13-17 (Red Cross Club Program)",
+  "categories": ["Emergency Response", "Community Service"],
+  "contact": "(973) 676-9200"
+},
+{
+  "title": "American Red Cross - Central New Jersey",
+  "address": "2279 Highway 33, Trenton, NJ 08690",
+  "website": "https://www.redcross.org/local/new-jersey/volunteer/",
+  "age": "13-17 (Red Cross Club Program)",
+  "categories": ["Emergency Response", "Disaster Relief"],
+  "contact": "(609) 890-1414"
+},
+{
+  "title": "American Red Cross - Southern New Jersey",
+  "address": "2307 Route 70 W, Cherry Hill, NJ 08002",
+  "website": "https://www.redcross.org/local/new-jersey/volunteer/",
+  "age": "13-17 (Red Cross Club Program)",
+  "categories": ["Emergency Response", "Community Service"],
+  "contact": "(856) 910-8000"
+},
+{
+  "title": "United Way of Greater Union County",
+  "address": "33 West Grand St, Elizabeth, NJ 07202",
+  "website": "https://www.uwguc.org/volunteer/",
+  "age": "16+",
+  "categories": ["Community Service", "Various Projects"],
+  "contact": "(908) 353-7171"
+},
+{
+  "title": "United Way of Northern New Jersey",
+  "address": "60 South Fullerton Ave, Montclair, NJ 07042",
+  "website": "https://www.unitedwaynnj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Community Service", "Education Support"],
+  "contact": "(973) 993-0303"
+},
+{
+  "title": "United Way of Gloucester County",
+  "address": "1 N Broad St, Woodbury, NJ 08096",
+  "website": "https://www.unitedwaygloucester.org/volunteer/",
+  "age": "16+",
+  "categories": ["Community Service", "Various Projects"],
+  "contact": "(856) 845-4240"
+},
+{
+  "title": "Community FoodBank of New Jersey - Hillside",
+  "address": "31 Evans Terminal, Hillside, NJ 07205",
+  "website": "https://cfbnj.org/volunteer/",
+  "age": "16+ (14+ with adult supervision)",
+  "categories": ["Food Distribution", "Hunger Relief"],
+  "contact": "(908) 355-3663"
+},
+{
+  "title": "Community FoodBank of New Jersey - Egg Harbor Township",
+  "address": "6735 Black Horse Pike, Egg Harbor Township, NJ 08234",
+  "website": "https://cfbnj.org/volunteer/",
+  "age": "16+ (14+ with adult supervision)",
+  "categories": ["Food Distribution", "Hunger Relief"],
+  "contact": "(609) 383-8843"
+},{
+  "title": "Fulfill Food Bank - Neptune",
+  "address": "3300 Route 66, Neptune, NJ 07753",
+  "website": "https://fulfillnj.org/volunteer/",
+  "age": "16+ (younger with adult)",
+  "categories": ["Food Sorting", "Distribution"],
+  "contact": "(732) 918-2600"
+},
+{
+  "title": "Fulfill Food Bank - Freehold",
+  "address": "804 Ginesi Dr, Freehold, NJ 07728",
+  "website": "https://fulfillnj.org/volunteer/",
+  "age": "16+ (younger with adult)",
+  "categories": ["Food Sorting", "Distribution"],
+  "contact": "(732) 918-2600"
+},
+{
+  "title": "Cathedral Kitchen - Camden",
+  "address": "1514 Federal St, Camden, NJ 08102",
+  "website": "https://www.cathedralkitchen.org/volunteer/",
+  "age": "16+",
+  "categories": ["Food Service", "Hunger Relief"],
+  "contact": "(856) 964-8894"
+},
+{
+  "title": "Eva's Kitchen - Paterson",
+  "address": "393 Main St, Paterson, NJ 07503",
+  "website": "https://www.evaskitchen.org/volunteer/",
+  "age": "16+",
+  "categories": ["Food Service", "Community Support"],
+  "contact": "(973) 881-8361"
+},
+{
+  "title": "Hoboken Shelter - Hoboken",
+  "address": "300 Bloomfield St, Hoboken, NJ 07030",
+  "website": "https://www.hobokenshelter.org/volunteer/",
+  "age": "16+",
+  "categories": ["Food Service", "Homeless Support"],
+  "contact": "(201) 656-3030"
+},
+{
+  "title": "Morristown Community Soup Kitchen",
+  "address": "31 Early St, Morristown, NJ 07960",
+  "website": "https://www.morristowncommunitysoupkitchen.org/volunteer/",
+  "age": "16+",
+  "categories": ["Food Service", "Community Support"],
+  "contact": "(973) 538-0431"
+},
+{
+  "title": "Trenton Area Soup Kitchen",
+  "address": "72 Carroll St, Trenton, NJ 08609",
+  "website": "https://www.task-nj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Food Service", "Hunger Relief"],
+  "contact": "(609) 695-5456"
+},
+{
+  "title": "HomeFront - Lawrenceville",
+  "address": "1880 Princeton Ave, Lawrenceville, NJ 08648",
+  "website": "https://www.homefrontnj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Food Pantry", "FreeStore", "Community Support"],
+  "contact": "(609) 989-9417"
+},
+{
+  "title": "St. Hubert's Animal Welfare Center - Madison",
+  "address": "575 Woodland Ave, Madison, NJ 07940",
+  "website": "https://www.sthuberts.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(973) 377-2295"
+},
+{
+  "title": "St. Hubert's Animal Welfare Center - North Branch",
+  "address": "2915 Route 22 E, North Branch, NJ 08876",
+  "website": "https://www.sthuberts.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Dog Walking"],
+  "contact": "(908) 526-3330"
+},{
+  "title": "Bergen County Animal Shelter",
+  "address": "100 United Ln, Teterboro, NJ 07608",
+  "website": "https://www.co.bergen.nj.us/animal-shelter/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Dog Walking"],
+  "contact": "(201) 229-4600"
+},
+{
+  "title": "Monmouth County SPCA",
+  "address": "260 Wall St, Eatontown, NJ 07724",
+  "website": "https://monmouthcountyspca.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(732) 542-5960"
+},
+{
+  "title": "Associated Humane Societies - Newark",
+  "address": "124 Evergreen Ave, Newark, NJ 07114",
+  "website": "https://ahscares.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(973) 824-7080"
+},
+{
+  "title": "Associated Humane Societies - Forked River",
+  "address": "53 Rt 9 S, Forked River, NJ 08731",
+  "website": "https://ahscares.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(609) 693-1900"
+},
+{
+  "title": "Associated Humane Societies - Tinton Falls",
+  "address": "701 Eatontown Blvd, Tinton Falls, NJ 07724",
+  "website": "https://ahscares.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(732) 922-0100"
+},
+{
+  "title": "Burlington County Animal Shelter",
+  "address": "35 Academy Dr, Westampton, NJ 08060",
+  "website": "https://www.co.burlington.nj.us/animal-shelter/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care"],
+  "contact": ""
+},
+{
+  "title": "Gloucester County Animal Shelter",
+  "address": "1200 N Delsea Dr, Clayton, NJ 08312",
+  "website": "https://www.gcas.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(856) 881-2828"
+},
+{
+  "title": "Ramapo-Bergen Animal Refuge",
+  "address": "2 Shelter Ln, Oakland, NJ 07436",
+  "website": "https://rbari.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Dog Walking", "Cat Care"],
+  "contact": "(201) 337-5180"
+},
+{
+  "title": "Woodbridge Animal Shelter",
+  "address": "100 Prospect St, Woodbridge, NJ 07095",
+  "website": "https://www.woodbridgeanimalcenter.org/volunteer/",
+  "age": "16+",
+  "categories": ["Animal Care", "Shelter Support"],
+  "contact": "(732) 596-4500"
+},
+{
+  "title": "TAC Marlboro (Teen Activity Center)",
+  "address": "1979 Township Dr, Marlboro, NJ 07746",
+  "website": "https://www.marlboro-nj.gov/departments/community-services/teen-activity-center/",
+  "age": "13-18",
+  "categories": ["Teen Leadership", "Community Service Projects"],
+  "contact": "(732) 536-0200"
+},{
+  "title": "PALS Teen Volunteer Program",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.palsnj.org/teen-volunteers/",
+  "age": "14-18",
+  "categories": ["Peer Tutoring", "Academic Support", "Community Service"],
+  "contact": "(732) 607-8100"
+},
+{
+  "title": "STEAMpark Teen STEM Mentoring",
+  "address": "Various locations in NJ",
+  "website": "https://www.steampark.org/teen-mentors/",
+  "age": "High school students",
+  "categories": ["STEM Education", "Mentoring", "Community Service"],
+  "contact": "Contact through website"
+},
+{
+  "title": "Key Club International - NJ Districts",
+  "address": "Various high schools throughout NJ",
+  "website": "https://www.keyclub.org/",
+  "age": "High school students",
+  "categories": ["Community Service", "Leadership Development"],
+  "contact": "Contact local high school chapters"
+},
+{
+  "title": "National Honor Society - NJ Chapters",
+  "address": "Various high schools throughout NJ",
+  "website": "https://www.nhs.us/",
+  "age": "High school students (grades 10-12)",
+  "categories": ["Community Service", "Academic Support"],
+  "contact": "Contact local high school chapters"
+},
+{
+  "title": "Interact Club - Rotary Youth Service",
+  "address": "Various high schools throughout NJ",
+  "website": "https://www.rotary.org/en/get-involved/interact-clubs",
+  "age": "14-18",
+  "categories": ["Community Service", "International Service"],
+  "contact": "Contact local Rotary clubs"
+},
+{
+  "title": "Conserve Wildlife Foundation of New Jersey",
+  "address": "1 Eldridge Rd, Trenton, NJ 08618",
+  "website": "https://www.conservewildlifenj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Wildlife Conservation", "Environmental Education"],
+  "contact": "(609) 984-6012"
+},
+{
+  "title": "New Jersey Audubon Society",
+  "address": "9 Hardscrabble Rd, Bernardsville, NJ 07924",
+  "website": "https://www.njaudubon.org/volunteer/",
+  "age": "16+",
+  "categories": ["Bird Conservation", "Environmental Education"],
+  "contact": "(908) 204-8998"
+},
+{
+  "title": "Pinelands Preservation Alliance",
+  "address": "17 Pemberton Rd, Southampton, NJ 08088",
+  "website": "https://www.pinelandsalliance.org/volunteer/",
+  "age": "16+",
+  "categories": ["Environmental Conservation", "Trail Maintenance"],
+  "contact": "(609) 859-8860"
+},
+{
+  "title": "Clean Ocean Action",
+  "address": "18 Hartshorne Dr, Highlands, NJ 07732",
+  "website": "https://cleanoceanaction.org/volunteer/",
+  "age": "16+",
+  "categories": ["Beach Cleanups", "Environmental Advocacy"],
+  "contact": "(732) 872-0111"
+},
+{
+  "title": "Sustainable Jersey Youth Corps",
+  "address": "Various locations throughout NJ",
+  "website": "https://www.sustainablejersey.com/actions/youth-corps/",
+  "age": "14-18",
+  "categories": ["Environmental Projects", "Sustainability"],
+  "contact": "(609) 890-3650"
+},{
+  "title": "Special Olympics New Jersey",
+  "address": "1 Eunice Kennedy Shriver Way, Lawrenceville, NJ 08648",
+  "website": "https://www.sonj.org/volunteer/",
+  "age": "14+",
+  "categories": ["Sports Support", "Event Assistance"],
+  "contact": "(609) 896-1888"
+},
+{
+  "title": "The Arc of New Jersey",
+  "address": "985 Livingston Ave, North Brunswick, NJ 08902",
+  "website": "https://www.arcnj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Disability Advocacy", "Program Support"],
+  "contact": "(732) 246-2525"
+},
+{
+  "title": "Friendship Circle of New Jersey",
+  "address": "1079 Riverview Dr, Totowa, NJ 07512",
+  "website": "https://www.friendshipcircle.org/volunteer/",
+  "age": "14+",
+  "categories": ["Special Needs Support", "Recreation Programs"],
+  "contact": "(973) 837-1152"
+},
+{
+  "title": "Camp Nejeda Foundation",
+  "address": "910 Saddleback Rd, Stillwater, NJ 07875",
+  "website": "https://campnejeda.org/volunteer/",
+  "age": "16+ (CIT program available)",
+  "categories": ["Diabetes Camp Support", "Youth Programs"],
+  "contact": "(973) 383-2611"
+},
+{
+  "title": "Visiting Nurse Service of New Jersey",
+  "address": "11 Philips Pkwy, Montvale, NJ 07645",
+  "website": "https://www.vnsnj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Senior Companionship", "Administrative Support"],
+  "contact": "(201) 930-1001"
+},
+{
+  "title": "Jewish Family Services of MetroWest",
+  "address": "570 West Mount Pleasant Ave, Livingston, NJ 07039",
+  "website": "https://www.jfsmetrowest.org/volunteer/",
+  "age": "16+",
+  "categories": ["Senior Services", "Community Support"],
+  "contact": "(973) 740-1233"
+},
+{
+  "title": "Meals on Wheels - Morris County",
+  "address": "15 Cattano Ave, Morristown, NJ 07960",
+  "website": "https://www.morrismeals.org/volunteer/",
+  "age": "16+",
+  "categories": ["Meal Delivery", "Senior Support"],
+  "contact": "(973) 538-5244"
+},
+{
+  "title": "Senior Planet - New Jersey",
+  "address": "Various locations throughout NJ",
+  "website": "https://seniorplanet.org/volunteer/",
+  "age": "16+",
+  "categories": ["Technology Support", "Senior Programs"],
+  "contact": "Contact local centers"
+},
+{
+  "title": "Covenant House New Jersey",
+  "address": "330 Washington St, Newark, NJ 07102",
+  "website": "https://www.covenanthouse.org/volunteer/",
+  "age": "18+ (16+ with parent/guardian)",
+  "categories": ["Homeless Youth Support", "Community Service"],
+  "contact": "(973) 621-8705"
+},
+{
+  "title": "Habitat for Humanity - New Jersey",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.habitat.org/volunteer/",
+  "age": "16+",
+  "categories": ["Home Building", "Community Development"],
+  "contact": "Contact local affiliates"
+},{
+  "title": "Salvation Army - New Jersey",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.salvationarmy.org/volunteer/",
+  "age": "16+",
+  "categories": ["Community Service", "Disaster Relief"],
+  "contact": "Contact local corps"
+},
+{
+  "title": "Paper Mill Playhouse",
+  "address": "22 Brookside Dr, Millburn, NJ 07041",
+  "website": "https://www.papermill.org/volunteer/",
+  "age": "16+",
+  "categories": ["Theater Support", "Event Assistance"],
+  "contact": "(973) 379-3636"
+},
+{
+  "title": "Newark Museum of Art",
+  "address": "49 Washington St, Newark, NJ 07102",
+  "website": "https://www.newarkmuseumart.org/volunteer/",
+  "age": "16+",
+  "categories": ["Museum Support", "Educational Programs"],
+  "contact": "(973) 596-6550"
+},
+{
+  "title": "Grounds for Sculpture",
+  "address": "80 Sculptors Way, Hamilton, NJ 08619",
+  "website": "https://www.groundsforsculpture.org/volunteer/",
+  "age": "16+",
+  "categories": ["Garden Maintenance", "Event Support"],
+  "contact": "(609) 586-0616"
+},
+{
+  "title": "Morris Museum",
+  "address": "6 Normandy Heights Rd, Morristown, NJ 07960",
+  "website": "https://morrismuseum.org/volunteer/",
+  "age": "16+",
+  "categories": ["Museum Support", "Educational Programs"],
+  "contact": "(973) 971-3700"
+},
+{
+  "title": "Boys & Girls Clubs of New Jersey",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.bgcnj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Youth Mentorship", "Program Support"],
+  "contact": "Contact local clubs"
+},
+{
+  "title": "YMCA of Greater Monmouth County",
+  "address": "Multiple locations in Monmouth County",
+  "website": "https://www.ymcagmc.org/volunteer/",
+  "age": "16+",
+  "categories": ["Youth Programs", "Community Service"],
+  "contact": "Contact local branches"
+},
+{
+  "title": "Girl Scouts of Central & Southern New Jersey",
+  "address": "1 Bethany Rd, Hazlet, NJ 07730",
+  "website": "https://www.gscssnj.org/volunteer/",
+  "age": "16+",
+  "categories": ["Youth Development", "Program Support"],
+  "contact": "(732) 739-3500"
+},
+{
+  "title": "Boy Scouts of America - New Jersey",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.scouting.org/volunteer/",
+  "age": "16+",
+  "categories": ["Youth Development", "Outdoor Programs"],
+  "contact": "Contact local councils"
+},
+{
+  "title": "Homeless Solutions - Morris County",
+  "address": "1 Randall Ave, Morristown, NJ 07960",
+  "website": "https://www.homelesssolutions.org/volunteer/",
+  "age": "16+",
+  "categories": ["Homeless Support", "Community Service"],
+  "contact": "(973) 993-0441"
+},{
+  "title": "Interfaith Hospitality Network",
+  "address": "1830 Front St, Scotch Plains, NJ 07076",
+  "website": "https://www.ihnunion.org/volunteer/",
+  "age": "16+",
+  "categories": ["Family Homelessness Support"],
+  "contact": "(908) 753-4001"
+},
+{
+  "title": "Center for Hope & Safety",
+  "address": "1 Elm Row, New Brunswick, NJ 08901",
+  "website": "https://www.centerforhopeandsafety.org/volunteer/",
+  "age": "16+",
+  "categories": ["Domestic Violence Support", "Community Service"],
+  "contact": "(732) 249-4900"
+},
+{
+  "title": "Miracle League of New Jersey",
+  "address": "Various locations throughout NJ",
+  "website": "https://www.miracleleaguenj.org/volunteer/",
+  "age": "14+",
+  "categories": ["Special Needs Sports", "Recreation Support"],
+  "contact": "Contact local leagues"
+},
+{
+  "title": "New Jersey Recreation & Parks Association",
+  "address": "Various locations throughout NJ",
+  "website": "https://www.njrpa.org/volunteer/",
+  "age": "16+",
+  "categories": ["Recreation Programs", "Community Events"],
+  "contact": "Contact local parks departments"
+},
+{
+  "title": "Challenger Sports League",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.challengersportsleague.org/volunteer/",
+  "age": "14+",
+  "categories": ["Adaptive Sports", "Special Needs Recreation"],
+  "contact": "(732) 985-0500"
+},
+{
+  "title": "Meals on Wheels - Morris County",
+  "address": "15 Cattano Ave, Morristown, NJ 07960",
+  "website": "https://www.morrismeals.org/volunteer/",
+  "age": "16+",
+  "categories": ["Meal Delivery", "Senior Support"],
+  "contact": "(973) 538-5244"
+},
+{
+  "title": "Senior Planet - New Jersey",
+  "address": "Various locations throughout NJ",
+  "website": "https://seniorplanet.org/volunteer/",
+  "age": "16+",
+  "categories": ["Technology Support", "Senior Programs"],
+  "contact": "Contact local centers"
+},
+{
+  "title": "Covenant House New Jersey",
+  "address": "330 Washington St, Newark, NJ 07102",
+  "website": "https://www.covenanthouse.org/volunteer/",
+  "age": "18+ (16+ with parent/guardian)",
+  "categories": ["Homeless Youth Support", "Community Service"],
+  "contact": "(973) 621-8705"
+},
+{
+  "title": "Habitat for Humanity - New Jersey",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.habitat.org/volunteer/",
+  "age": "16+",
+  "categories": ["Home Building", "Community Development"],
+  "contact": "Contact local affiliates"
+},
+{
+  "title": "Salvation Army - New Jersey",
+  "address": "Multiple locations throughout NJ",
+  "website": "https://www.salvationarmy.org/volunteer/",
+  "age": "16+",
+  "categories": ["Community Service", "Disaster Relief"],
+  "contact": "Contact local corps"
+}
+]
+

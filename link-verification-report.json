@@ -1,0 +1,774 @@
+{
+  "timestamp": "2025-08-05T03:33:32.543Z",
+  "summary": {
+    "working": 61,
+    "redirected": 12,
+    "broken": 63,
+    "noWebsite": 0,
+    "total": 136
+  },
+  "details": {
+    "working": [
+      {
+        "title": "RWJ University Hospital - New Brunswick",
+        "website": "https://www.rwjbh.org/rwj-university-hospital-new-brunswick/volunteer-opportunities-at-rwjuh/teen-volunteers/",
+        "status": 200
+      },
+      {
+        "title": "RWJ University Hospital - Somerset",
+        "website": "https://www.rwjbh.org/rwj-university-hospital-somerset/",
+        "status": 200
+      },
+      {
+        "title": "RWJ University Hospital - Hamilton",
+        "website": "https://www.rwjbh.org/rwj-university-hospital-hamilton/volunteer-opportunities-at-rwjuh-hamilton/",
+        "status": 200
+      },
+      {
+        "title": "Morristown Medical Center",
+        "website": "https://ahs.atlantichealth.org/patients-visitors/donate-volunteer/volunteer.html",
+        "status": 200
+      },
+      {
+        "title": "Hackensack University Medical Center",
+        "website": "https://www.hackensackmeridianhealth.org/en/patients-and-visitors/volunteer-program",
+        "status": 200
+      },
+      {
+        "title": "Jersey Shore University Medical Center",
+        "website": "https://www.hackensackmeridianhealth.org/en/patients-and-visitors/volunteer-program",
+        "status": 200
+      },
+      {
+        "title": "Riverview Medical Center",
+        "website": "https://www.hackensackmeridianhealth.org/en/patients-and-visitors/volunteer-program",
+        "status": 200
+      },
+      {
+        "title": "Mountainside Medical Center",
+        "website": "https://mountainsidemedicalcenter.com/patients-and-visitors/volunteering/",
+        "status": 200
+      },
+      {
+        "title": "Burlington County Library - Westampton",
+        "website": "https://bcls.lib.nj.us/volunteer-opportunities/",
+        "status": 200
+      },
+      {
+        "title": "Ocean County Library - Toms River",
+        "website": "https://www.oceancountylibrary.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Ocean County Library - Brick",
+        "website": "https://www.oceancountylibrary.org/branches/brick/",
+        "status": 200
+      },
+      {
+        "title": "Ocean County Library - Lacey",
+        "website": "https://www.oceancountylibrary.org/branches/lacey/",
+        "status": 200
+      },
+      {
+        "title": "Ocean County Library - Jackson",
+        "website": "https://www.oceancountylibrary.org/branches/jackson/",
+        "status": 200
+      },
+      {
+        "title": "Old Bridge Public Library",
+        "website": "https://oldbridgelibrary.org/teen-volunteering/",
+        "status": 200
+      },
+      {
+        "title": "Newark Public Library",
+        "website": "https://www.npl.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "PALS Learning Center - Old Bridge",
+        "website": "http://www.palsoldbridge.com/",
+        "status": 200
+      },
+      {
+        "title": "PALS Learning Center - Edison",
+        "website": "https://palsnorthedison.com/",
+        "status": 200
+      },
+      {
+        "title": "PALS Learning Center - South Plainfield",
+        "website": "https://palssouthplainfield.com/",
+        "status": 200
+      },
+      {
+        "title": "STEAMpark - Teen STEM Mentoring",
+        "website": "https://www.steampark.org/",
+        "status": 200
+      },
+      {
+        "title": "PALS Learning Center - Marlboro",
+        "website": "http://www.palsoldbridge.com/",
+        "status": 200
+      },
+      {
+        "title": "Jersey Cares - Newark Office",
+        "website": "https://www.jerseycares.org/",
+        "status": 200
+      },
+      {
+        "title": "Jersey Cares - Trenton Office",
+        "website": "https://www.jerseycares.org/",
+        "status": 200
+      },
+      {
+        "title": "Jersey Cares - Camden Office",
+        "website": "https://www.jerseycares.org/",
+        "status": 200
+      },
+      {
+        "title": "Jersey Cares - Livingston Youth Service Events",
+        "website": "https://www.jerseycares.org/youth-service",
+        "status": 200
+      },
+      {
+        "title": "American Red Cross - Northern New Jersey",
+        "website": "https://www.redcross.org/local/new-jersey/volunteer.html",
+        "status": 200
+      },
+      {
+        "title": "American Red Cross - Central New Jersey",
+        "website": "https://www.redcross.org/local/new-jersey/volunteer.html",
+        "status": 200
+      },
+      {
+        "title": "American Red Cross - Southern New Jersey",
+        "website": "https://www.redcross.org/local/new-jersey/volunteer.html",
+        "status": 200
+      },
+      {
+        "title": "United Way of Northern New Jersey",
+        "website": "https://www.unitedwaynnj.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Fulfill Food Bank - Neptune",
+        "website": "https://fulfillnj.org/ways-to-help/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Fulfill Food Bank - Freehold",
+        "website": "https://fulfillnj.org/ways-to-help/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "HomeFront - Lawrenceville",
+        "website": "https://www.homefrontnj.org/Volunteer/",
+        "status": 200
+      },
+      {
+        "title": "St. Hubert's Animal Welfare Center - Madison",
+        "website": "https://www.sthuberts.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "St. Hubert's Animal Welfare Center - North Branch",
+        "website": "https://www.sthuberts.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Monmouth County SPCA",
+        "website": "https://monmouthcountyspca.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Associated Humane Societies - Newark",
+        "website": "https://ahscares.org",
+        "status": 200
+      },
+      {
+        "title": "Associated Humane Societies - Forked River",
+        "website": "https://ahscares.org",
+        "status": 200
+      },
+      {
+        "title": "Associated Humane Societies - Tinton Falls",
+        "website": "https://ahscares.org",
+        "status": 200
+      },
+      {
+        "title": "Ramapo-Bergen Animal Refuge",
+        "website": "https://rbari.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Key Club International - NJ Districts",
+        "website": "https://www.keyclub.org/",
+        "status": 200
+      },
+      {
+        "title": "Interact Club - Rotary Youth Service",
+        "website": "https://www.rotary.org/en/get-involved/interact-clubs",
+        "status": 200
+      },
+      {
+        "title": "New Jersey Audubon Society",
+        "website": "https://njaudubon.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Pinelands Preservation Alliance",
+        "website": "https://pinelandsalliance.org/protecting-the-pinelands/how-you-can-help-protect-the-pinelands/volunteer-for-ppa/",
+        "status": 200
+      },
+      {
+        "title": "Clean Ocean Action",
+        "website": "https://cleanoceanaction.org/index.php?id=87",
+        "status": 200
+      },
+      {
+        "title": "Special Olympics New Jersey",
+        "website": "https://www.sonj.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Jewish Family Services of MetroWest",
+        "website": "https://www.jfsmetrowest.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Senior Planet - New Jersey",
+        "website": "https://seniorplanet.org/get-involved/volunteer-with-us/",
+        "status": 200
+      },
+      {
+        "title": "Covenant House New Jersey",
+        "website": "https://www.covenanthouse.org/get-involved/take-action/volunteer",
+        "status": 200
+      },
+      {
+        "title": "Morris Museum",
+        "website": "https://morrismuseum.org/join-our-team/volunteer-program",
+        "status": 200
+      },
+      {
+        "title": "Boys & Girls Clubs of New Jersey",
+        "website": "https://bgcnj.org/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Senior Planet - New Jersey",
+        "website": "https://seniorplanet.org/get-involved/volunteer-with-us/",
+        "status": 200
+      },
+      {
+        "title": "Covenant House New Jersey",
+        "website": "https://www.covenanthouse.org/get-involved/take-action/volunteer",
+        "status": 200
+      },
+      {
+        "title": "United Way of Monmouth and Ocean Counties",
+        "website": "https://www.uwmoc.org/volunteer",
+        "status": 200
+      },
+      {
+        "title": "HABCore",
+        "website": "https://habcore.org/",
+        "status": 200
+      },
+      {
+        "title": "Monmouth County Park System - VIP (Volunteer in Parks)",
+        "website": "https://www.monmouthcountyparks.com/",
+        "status": 200
+      },
+      {
+        "title": "Make-a-Wish New Jersey - Kids For Wish Kids",
+        "website": "https://wish.org/nj/volunteer",
+        "status": 200
+      },
+      {
+        "title": "Monmouth Medical Center",
+        "website": "https://www.rwjbh.org/monmouth-medical-center/volunteer/",
+        "status": 200
+      },
+      {
+        "title": "Historic Village at Allaire",
+        "website": "https://allairevillage.org/",
+        "status": 200
+      },
+      {
+        "title": "Monmouth County SPCA",
+        "website": "https://monmouthcountyspca.org/",
+        "status": 200
+      },
+      {
+        "title": "Special Strides Therapeutic Riding Center",
+        "website": "https://specialstrides.com/",
+        "status": 200
+      },
+      {
+        "title": "MOCEANS Center for Independent Living",
+        "website": "https://www.moceans.org/",
+        "status": 200
+      },
+      {
+        "title": "JBJ Soul Kitchen",
+        "website": "https://jbjsoulkitchen.org/",
+        "status": 200
+      }
+    ],
+    "broken": [
+      {
+        "title": "Monmouth County Library - Colts Neck",
+        "website": "https://monmouthcountylib.org/",
+        "error": "socket hang up",
+        "status": 0
+      },
+      {
+        "title": "Monmouth County Library - Marlboro",
+        "website": "https://monmouthcountylib.org/",
+        "error": "socket hang up",
+        "status": 0
+      },
+      {
+        "title": "Monmouth County Library - Howell",
+        "website": "https://monmouthcountylib.org/",
+        "error": "socket hang up",
+        "status": 0
+      },
+      {
+        "title": "Monmouth County Library - Freehold",
+        "website": "https://monmouthcountylib.org/",
+        "error": "socket hang up",
+        "status": 0
+      },
+      {
+        "title": "Monmouth County Library - Wall",
+        "website": "https://monmouthcountylib.org/",
+        "error": "socket hang up",
+        "status": 0
+      },
+      {
+        "title": "Morris County Library - Whippany",
+        "website": "https://www.mclib.info/Home",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Morris County Library - Randolph",
+        "website": "https://www.mclib.info/Home",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Morris County Library - Parsippany",
+        "website": "https://www.mclib.info/Home",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Morris County Library - Chatham",
+        "website": "https://www.mclib.info/Home",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Morris County Library - Florham Park",
+        "website": "https://www.mclib.info/Home",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Morris County Library - Hanover",
+        "website": "https://www.mclib.info/Home",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Burlington County Library - Delran",
+        "website": "https://bcls.lib.nj.us/branches/delran/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Burlington County Library - Evesham",
+        "website": "https://bcls.lib.nj.us/branches/evesham/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Burlington County Library - Pemberton",
+        "website": "https://bcls.lib.nj.us/branches/pemberton/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Jersey City Public Library",
+        "website": "https://www.jclibrary.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Hoboken Public Library",
+        "website": "https://www.hobokenpubliclibrary.org/volunteer/",
+        "error": "HTTP 405",
+        "status": 405
+      },
+      {
+        "title": "Paterson Free Public Library",
+        "website": "https://www.patersonlibrary.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.patersonlibrary.org",
+        "status": 0
+      },
+      {
+        "title": "Kumon Math & Reading Center - Princeton",
+        "website": "https://www.kumon.com/princeton-nj/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Kumon Math & Reading Center - Edison",
+        "website": "https://www.kumon.com/edison-nj/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Kumon Math & Reading Center - Cherry Hill",
+        "website": "https://www.kumon.com/cherry-hill-nj/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Kumon Math & Reading Center - Morristown",
+        "website": "https://www.kumon.com/morristown-nj/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Sylvan Learning Center - Parsippany",
+        "website": "https://www.sylvanlearning.com/locations/parsippany/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Sylvan Learning Center - Cherry Hill",
+        "website": "https://www.sylvanlearning.com/locations/cherry-hill/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Mathnasium - Middletown",
+        "website": "https://www.mathnasium.com/middletown/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Mathnasium - Princeton",
+        "website": "https://www.mathnasium.com/princeton/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "United Way of Greater Union County",
+        "website": "https://www.uwguc.org/how-you-can-help",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "United Way of Gloucester County",
+        "website": "https://www.unitedwaygloucester.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.unitedwaygloucester.org",
+        "status": 0
+      },
+      {
+        "title": "Community FoodBank of New Jersey - Hillside",
+        "website": "https://cfbnj.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Community FoodBank of New Jersey - Egg Harbor Township",
+        "website": "https://cfbnj.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Cathedral Kitchen - Camden",
+        "website": "https://www.cathedralkitchen.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Eva's Kitchen - Paterson",
+        "website": "https://www.evaskitchen.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.evaskitchen.org",
+        "status": 0
+      },
+      {
+        "title": "Morristown Community Soup Kitchen",
+        "website": "https://www.morristowncommunitysoupkitchen.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.morristowncommunitysoupkitchen.org",
+        "status": 0
+      },
+      {
+        "title": "Trenton Area Soup Kitchen",
+        "website": "https://www.task-nj.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.task-nj.org",
+        "status": 0
+      },
+      {
+        "title": "Bergen County Animal Shelter",
+        "website": "https://www.co.bergen.nj.us/animal-shelter/volunteer/",
+        "error": "certificate has expired",
+        "status": 0
+      },
+      {
+        "title": "Burlington County Animal Shelter",
+        "website": "https://www.co.burlington.nj.us/animal-shelter/volunteer/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Gloucester County Animal Shelter",
+        "website": "https://www.gcas.org/volunteer/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Woodbridge Animal Shelter",
+        "website": "https://www.woodbridgeanimalcenter.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.woodbridgeanimalcenter.org",
+        "status": 0
+      },
+      {
+        "title": "PALS Teen Volunteer Program",
+        "website": "https://www.palsnj.org/teen-volunteers/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Conserve Wildlife Foundation of New Jersey",
+        "website": "https://www.conservewildlifenj.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Sustainable Jersey Youth Corps",
+        "website": "https://www.sustainablejersey.com/actions/youth-corps/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "The Arc of New Jersey",
+        "website": "https://www.arcnj.org/volunteer",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Friendship Circle of New Jersey",
+        "website": "https://www.friendshipcircle.org/volunteer/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Camp Nejeda Foundation",
+        "website": "https://www.campnejeda.org/volunteer/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Visiting Nurse Service of New Jersey",
+        "website": "https://www.vnsnj.org/volunteer/",
+        "error": "HTTP 405",
+        "status": 405
+      },
+      {
+        "title": "Meals on Wheels - Morris County",
+        "website": "https://www.morrismeals.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.morrismeals.org",
+        "status": 0
+      },
+      {
+        "title": "Paper Mill Playhouse",
+        "website": "https://www.papermill.org/volunteer/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "Newark Museum of Art",
+        "website": "https://www.newarkmuseumart.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Grounds for Sculpture",
+        "website": "https://www.groundsforsculpture.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "YMCA of Greater Monmouth County",
+        "website": "https://www.ymcagmc.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.ymcagmc.org",
+        "status": 0
+      },
+      {
+        "title": "Girl Scouts of Central & Southern New Jersey",
+        "website": "https://www.gscssnj.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.gscssnj.org",
+        "status": 0
+      },
+      {
+        "title": "Boy Scouts of America - New Jersey",
+        "website": "https://www.scouting.org/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Interfaith Hospitality Network",
+        "website": "https://www.ihnunion.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.ihnunion.org",
+        "status": 0
+      },
+      {
+        "title": "Center for Hope & Safety",
+        "website": "https://www.centerforhopeandsafety.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.centerforhopeandsafety.org",
+        "status": 0
+      },
+      {
+        "title": "Miracle League of New Jersey",
+        "website": "https://www.miracleleaguenj.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.miracleleaguenj.org",
+        "status": 0
+      },
+      {
+        "title": "Challenger Sports League",
+        "website": "https://www.challengersportsleague.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.challengersportsleague.org",
+        "status": 0
+      },
+      {
+        "title": "Meals on Wheels - Morris County",
+        "website": "https://www.morrismeals.org/volunteer/",
+        "error": "getaddrinfo ENOTFOUND www.morrismeals.org",
+        "status": 0
+      },
+      {
+        "title": "LunchBreak",
+        "website": "https://lunchbreak.org/",
+        "error": "HTTP 403",
+        "status": 403
+      },
+      {
+        "title": "Monmouth County Library Teen Advisory Board",
+        "website": "https://monmouthcountylib.org/",
+        "error": "socket hang up",
+        "status": 0
+      },
+      {
+        "title": "The Food Bank of Monmouth and Ocean Counties",
+        "website": "https://www.foodbankmoc.org/",
+        "error": "Hostname/IP does not match certificate's altnames: Host: www.foodbankmoc.org. is not in the cert's altnames: DNS:*.wpengine.com, DNS:wpengine.com",
+        "status": 0
+      },
+      {
+        "title": "Strand Theater",
+        "website": "https://www.strandlakewood.org/",
+        "error": "getaddrinfo ENOTFOUND www.strandlakewood.org",
+        "status": 0
+      },
+      {
+        "title": "Enable, Inc",
+        "website": "https://www.enableinc.org/volunteer",
+        "error": "HTTP 405",
+        "status": 405
+      },
+      {
+        "title": "4H Monmouth County",
+        "website": "https://njaes.rutgers.edu/4h/",
+        "error": "HTTP 404",
+        "status": 404
+      },
+      {
+        "title": "CentraState Medical Center",
+        "website": "https://www.centrastate.com/volunteer/",
+        "error": "HTTP 403",
+        "status": 403
+      }
+    ],
+    "redirected": [
+      {
+        "title": "Overlook Medical Center",
+        "original": "https://ahs.atlantichealth.org/locations/hospitals/overlook-medical-center.html",
+        "redirected": "https://www.atlantichealth.org/locations/overlook-medical-center",
+        "status": 301
+      },
+      {
+        "title": "Newton Medical Center",
+        "original": "https://ahs.atlantichealth.org/locations/hospitals/newton-medical-center.html",
+        "redirected": "https://www.atlantichealth.org/locations/newton-medical-center",
+        "status": 301
+      },
+      {
+        "title": "Learning Express - Westfield",
+        "original": "https://www.learningexpress.com/westfield/",
+        "redirected": "https://learningexpress.com/westfield/",
+        "status": 301
+      },
+      {
+        "title": "Hoboken Shelter - Hoboken",
+        "original": "https://www.hobokenshelter.org/volunteer/",
+        "redirected": "/on-site-volunteering",
+        "status": 302
+      },
+      {
+        "title": "TAC Marlboro (Teen Activity Center)",
+        "original": "https://www.marlboro-nj.gov/departments/community-services/teen-activity-center/",
+        "redirected": "/Errors/e404?aspxerrorpath=/departments/community-services/teen-activity-center/",
+        "status": 302
+      },
+      {
+        "title": "National Honor Society - NJ Chapters",
+        "original": "https://www.nhs.us/",
+        "redirected": "http://www.nationalhonorsociety.org/",
+        "status": 301
+      },
+      {
+        "title": "Habitat for Humanity - New Jersey",
+        "original": "http://www.habitat.org/volunteer",
+        "redirected": "https://www.habitat.org/volunteer",
+        "status": 301
+      },
+      {
+        "title": "Salvation Army - New Jersey",
+        "original": "https://www.salvationarmyusa.org/usn/volunteer/",
+        "redirected": "/volunteer/",
+        "status": 301
+      },
+      {
+        "title": "Homeless Solutions - Morris County",
+        "original": "https://www.homelesssolutions.org/how-you-can-help/donate-your-time/volunteer-opportunities/",
+        "redirected": "https://homelesssolutions.org/how-you-can-help/donate-your-time/volunteer-opportunities/",
+        "status": 301
+      },
+      {
+        "title": "New Jersey Recreation & Parks Association",
+        "original": "https://www.njrpa.org/volunteer/",
+        "redirected": "/Sys/Error/404",
+        "status": 302
+      },
+      {
+        "title": "Habitat for Humanity - New Jersey",
+        "original": "http://www.habitat.org/volunteer",
+        "redirected": "https://www.habitat.org/volunteer",
+        "status": 301
+      },
+      {
+        "title": "Salvation Army - New Jersey",
+        "original": "https://www.salvationarmyusa.org/usn/volunteer/",
+        "redirected": "/volunteer/",
+        "status": 301
+      }
+    ],
+    "noWebsite": []
+  }
+}
