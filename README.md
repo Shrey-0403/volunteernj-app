@@ -20,5 +20,8 @@ export EXPO_PUBLIC_LOCATIONIQ_API_KEY=your_key
 npx expo start
 ```
 
+## Timeline
+Started in August 2025 and built out over the months that followed. This public copy's commit history begins in December 2026; the original development history is kept in a private repository.
+
 ## Status
 Launched on iOS and Android, matching 50+ students with local organizations and reaching 100+ downloads.
